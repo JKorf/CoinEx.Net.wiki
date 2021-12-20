@@ -39,7 +39,7 @@ var coinExClient = new CoinExClient(new CoinExClientOptions
 
 ### Client structure
 Version 5 adds the `SpotApi` Api client under the `CoinExClient`, and a topic underneath that. This is done to keep the same client structure as other exchange implementations, more info on this [here](https://github.com/Jkorf/CryptoExchange.Net/wiki/Clients).
-In the CoinExSocketClient a `SpotStreams` Api client is added. This means all calls will have changed, though most will only need to add `SpotApi.[Topic].XXX`/`SpotStreams.XXX`:
+In the `CoinExSocketClient` a `SpotStreams` Api client is added. This means all calls will have changed, though most will only need to add `SpotApi.[Topic].XXX`/`SpotStreams.XXX`:
 
 *V5*
 ````C#
