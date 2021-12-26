@@ -1,3 +1,4 @@
+### ICoinExClient
 *[generated documentation]*  
 *Client for accessing the CoinEx API.*
   

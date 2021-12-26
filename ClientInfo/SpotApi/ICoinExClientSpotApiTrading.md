@@ -1,3 +1,5 @@
+### ICoinExClientSpotApiTrading
+`CoinExClient > SpotApi > Trading`  
 *[generated documentation]*  
 *CoinEx trading endpoints, placing and mananging orders.*
   

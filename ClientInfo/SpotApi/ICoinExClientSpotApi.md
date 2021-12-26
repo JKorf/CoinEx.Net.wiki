@@ -1,3 +1,5 @@
+### ICoinExClientSpotApi
+`CoinExClient > SpotApi `  
 *[generated documentation]*  
 *Spot API*
   
