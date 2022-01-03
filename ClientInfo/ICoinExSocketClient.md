@@ -1,4 +1,3 @@
-### ICoinExSocketClient
 *[generated documentation]*  
 *Client for accessing the CoinEx websocket API*
   

@@ -1,6 +1,5 @@
-### ICoinExSocketClientSpotStreams
-`CoinExClient > SpotApi > SpotStreams`  
 *[generated documentation]*  
+`CoinExClient > SpotApi > SpotStreams`  
 *Spot streams*
   
 

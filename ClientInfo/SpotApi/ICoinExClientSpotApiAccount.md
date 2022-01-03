@@ -1,6 +1,5 @@
-### ICoinExClientSpotApiAccount
-`CoinExClient > SpotApi > Account`  
 *[generated documentation]*  
+`CoinExClient > SpotApi > Account`  
 *CoinEx account endpoints. Account endpoints include balance info, withdraw/deposit info and requesting and account settings*
   
 

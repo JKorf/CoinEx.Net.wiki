@@ -1,6 +1,5 @@
-### ICoinExClientSpotApiExchangeData
-`CoinExClient > SpotApi > ExchangeData`  
 *[generated documentation]*  
+`CoinExClient > SpotApi > ExchangeData`  
 *CoinEx exchange data endpoints. Exchange data includes market data (tickers, order books, etc) and system status.*
   
 
